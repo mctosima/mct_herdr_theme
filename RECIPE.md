@@ -5,7 +5,7 @@ lists, agent filter buttons, pixel-art agent cards (skull, hood, terminal, lock,
 parts, and a live SYSMON panel. Framed panes sit over a looping matrix-rain GIF, with tty-style headers,
 and a shell-prompt status bar runs along the bottom.
 
-![MCT Hacker](layouts/mct-hacker.png)
+![MCT Hacker](preview.png)
 
 ## What you see
 
