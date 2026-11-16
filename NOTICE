@@ -1,0 +1,17 @@
+mct_herdr_theme
+Copyright 2026 mctosima
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This theme builds on the Herdr app (https://herdr.dev), licensed under the
+Apache License, Version 2.0:
+
+- mods/retro-agents and mods/retro-spaces start from Herdr's shipped
+  `agents` and `spaces` mods, restyled and extended.
+- mods/hacker-pane starts from Herdr's shipped `pane` mod (its split, zoom
+  and close icons come from there too).
+- mods/hacker-brand and mods/hacker-status follow Herdr's shipped
+  `workspace-chrome` and `workspace-status` mods.
+
+The pixel font these mods name ("PxPlus IBM VGA 8x16") is not included here;
+it ships with Herdr in mods/win98/fonts.
