@@ -15,3 +15,11 @@ Apache License, Version 2.0:
 
 The pixel font these mods name ("PxPlus IBM VGA 8x16") is not included here;
 it ships with Herdr in mods/win98/fonts.
+
+- mods/soundcheck-tabs is derived from Herdr's shipped tabs mod v0.1.18,
+  including its window control icons. Soundcheck customizes the tab titles.
+
+The MonaspiceXe Nerd Font Mono files under mods/soundcheck-cue/fonts come
+from the Nerd Fonts v3.4.0 Monaspace release, based on GitHub's Monaspace
+Xenon. Their accompanying license is in mods/soundcheck-cue/fonts/OFL.txt.
+https://github.com/ryanoasis/nerd-fonts/releases/tag/v3.4.0

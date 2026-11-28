@@ -1,0 +1,137 @@
+{
+  "id": "root",
+  "cloned_from": {
+    "name": "main",
+    "version": "0.1.18"
+  },
+  "type": "column",
+  "children": [
+    {
+      "id": "workspace-selector",
+      "type": "block",
+      "size": {
+        "px": 40
+      },
+      "content": {
+        "mod": "soundcheck-cue",
+        "props": {
+          "workspaces": true
+        }
+      },
+      "window_drag": true
+    },
+    {
+      "id": "tabs",
+      "type": "block",
+      "content": {
+        "mod": "soundcheck-tabs"
+      },
+      "window_drag": false,
+      "size": {
+        "px": 34
+      }
+    },
+    {
+      "id": "work-body",
+      "type": "row",
+      "children": [
+        {
+          "id": "main",
+          "type": "block",
+          "content": {
+            "tab": "active",
+            "pane": {
+              "header": {
+                "content": {
+                  "mod": "pane"
+                },
+                "reveal": "hover",
+                "height": 26,
+                "position": "bottom"
+              },
+              "background": "background",
+              "border": {
+                "width": 1,
+                "color": "border"
+              },
+              "focus": {
+                "width": 1,
+                "color": "accent"
+              },
+              "radius": 0,
+              "gap": 2,
+              "lone": false
+            }
+          }
+        },
+        {
+          "id": "panel",
+          "type": "column",
+          "children": [
+            {
+              "id": "panel-body",
+              "type": "stack",
+              "children": [
+                {
+                  "id": "files",
+                  "type": "block",
+                  "content": {
+                    "mod": "files"
+                  }
+                },
+                {
+                  "id": "changes",
+                  "type": "block",
+                  "content": {
+                    "mod": "changes"
+                  }
+                }
+              ],
+              "active": "files"
+            }
+          ],
+          "size": {
+            "px": 368
+          },
+          "min": 280,
+          "max": 900,
+          "hidden": true
+        }
+      ],
+      "padding": 0,
+      "gap": 0,
+      "divider": {
+        "width": 1,
+        "color": "border"
+      }
+    },
+    {
+      "id": "sidebar",
+      "type": "block",
+      "size": {
+        "px": 72
+      },
+      "content": {
+        "mod": "soundcheck-cue"
+      }
+    }
+  ],
+  "background": "canvas",
+  "terminal_padding": [
+    14,
+    10
+  ],
+  "titlebar": "none",
+  "traffic_lights": [
+    12,
+    14
+  ],
+  "theme": "soundcheck",
+  "preview": "layouts/soundcheck.svg",
+  "ui_font": "MonaspiceXe Nerd Font Mono",
+  "terminal_line_height": 1.12,
+  "resizable": false,
+  "font": "MonaspiceXe Nerd Font Mono",
+  "font_weight": 400,
+  "font_size": 15
+}

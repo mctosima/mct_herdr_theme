@@ -1,5 +1,7 @@
 # MCT Hacker
 
+For the Soundcheck layout, see its [installation, controls and customization guide](docs/soundcheck.md).
+
 A hacker skin for the Herdr app. The sidebar has a `root@herdr:~#` brand, collapsible SPACES and AGENTS
 lists, agent filter buttons, pixel-art agent cards (skull, hood, terminal, lock, virus, chip) with blinking
 parts, and a live SYSMON panel. Framed panes sit over a looping matrix-rain GIF, with tty-style headers,

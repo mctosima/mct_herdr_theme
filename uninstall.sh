@@ -3,15 +3,18 @@
 # Backups made by install.sh stay in <herdr home>/backups/.
 set -euo pipefail
 
+[[ $# -le 1 ]] || { echo "Usage: $0 [mct-hacker|soundcheck]" >&2; exit 2; }
+layout=${1:-mct-hacker}
+source "$(dirname "${BASH_SOURCE[0]}")/tools/package-files.sh"
+
 DEST="${HERDR_APP_HOME:-$HOME/.config/herdr-app}"
 [[ -d "$DEST" ]] || { echo "Herdr home not found at $DEST" >&2; exit 1; }
 
-if command -v herdr-app >/dev/null 2>&1 && herdr-app status 2>/dev/null | grep -q '"layout": "mct-hacker"'; then
+if command -v herdr-app >/dev/null 2>&1 && herdr-app status 2>/dev/null | grep -Fq "\"layout\": \"$layout\""; then
   herdr-app do layout.switch '{"name":"main"}' >/dev/null && echo "[+] switched back to main"
 fi
 
-for p in layouts/mct-hacker.json layouts/mct-hacker.png themes/mct-dusk.json backgrounds/matrix.gif \
-         mods/retro-spaces mods/retro-agents mods/hacker-brand mods/hacker-sysmon mods/hacker-status mods/hacker-pane; do
+for p in "${files[@]}"; do
   if [[ -e "$DEST/$p" ]]; then rm -rf "${DEST:?}/$p"; echo "[-] removed $p"; fi
 done
 echo "[+] done. Backups (if any) are in $DEST/backups/"
