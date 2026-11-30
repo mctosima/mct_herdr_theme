@@ -8,8 +8,12 @@ case "$layout" in
     mods=(retro-spaces retro-agents hacker-brand hacker-sysmon hacker-status hacker-pane)
     files=(themes/mct-dusk.json layouts/mct-hacker.png backgrounds/matrix.gif)
     ;;
+  mac-classic)
+    mods=(mac-classic)
+    files=(themes/mac-classic.json themes/mac-classic-night.json layouts/mac-classic.svg)
+    ;;
   *)
-    echo "Unknown layout '$layout'. Choose soundcheck or mct-hacker." >&2
+    echo "Unknown layout '$layout'. Choose soundcheck, mct-hacker or mac-classic." >&2
     exit 2
     ;;
 esac

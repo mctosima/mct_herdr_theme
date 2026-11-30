@@ -4,6 +4,7 @@
 #
 #   ./install.sh            install (existing files are backed up first)
 #   ./install.sh soundcheck  install Soundcheck
+#   ./install.sh mac-classic install Mac Classic (Mac OS 8 style)
 #   ./install.sh --dry-run  show what would be copied
 #
 # Herdr home: $HERDR_APP_HOME, else ~/.config/herdr-app.
@@ -16,8 +17,8 @@ layout=mct-hacker
 for arg in "$@"; do
   case "$arg" in
     --dry-run) DRY=1 ;;
-    soundcheck|mct-hacker) layout=$arg ;;
-    *) echo "Usage: $0 [mct-hacker|soundcheck] [--dry-run]" >&2; exit 2 ;;
+    soundcheck|mct-hacker|mac-classic) layout=$arg ;;
+    *) echo "Usage: $0 [mct-hacker|soundcheck|mac-classic] [--dry-run]" >&2; exit 2 ;;
   esac
 done
 source "$SRC/tools/package-files.sh"

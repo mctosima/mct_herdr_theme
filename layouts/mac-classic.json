@@ -1,0 +1,110 @@
+{
+  "id": "root",
+  "type": "column",
+  "children": [
+    {
+      "id": "menubar",
+      "type": "block",
+      "content": {
+        "mod": "mac-classic",
+        "props": {
+          "role": "menubar"
+        }
+      },
+      "size": {
+        "px": 16.667
+      },
+      "window_drag": true
+    },
+    {
+      "id": "screen",
+      "type": "row",
+      "resizable": false,
+      "children": [
+        {
+          "id": "main",
+          "type": "block",
+          "content": {
+            "tab": "active",
+            "pane": {
+              "header": {
+                "content": {
+                  "mod": "mac-classic",
+                  "props": {
+                    "role": "window"
+                  }
+                },
+                "reveal": "always",
+                "height": 16.667,
+                "position": "top"
+              },
+              "border": {
+                "width": 0.833,
+                "color": "#888888"
+              },
+              "focus": {
+                "width": 0.833,
+                "color": "#000000"
+              },
+              "radius": 0,
+              "gap": 10,
+              "lone": true
+            }
+          },
+          "padding": [
+            12,
+            6
+          ]
+        },
+        {
+          "id": "desktop",
+          "type": "block",
+          "content": {
+            "mod": "mac-classic",
+            "props": {
+              "role": "desktop"
+            }
+          },
+          "size": {
+            "px": 80
+          },
+          "window_drag": true
+        }
+      ]
+    },
+    {
+      "id": "strip",
+      "type": "block",
+      "content": {
+        "mod": "mac-classic",
+        "props": {
+          "role": "strip"
+        }
+      },
+      "size": {
+        "px": 20
+      },
+      "window_drag": true
+    }
+  ],
+  "background": {
+    "image": "mods/mac-classic/img/desktop-violet.png",
+    "fit": "cover"
+  },
+  "theme": "mac-classic",
+  "font": "Monaco",
+  "font_size": 13,
+  "ui_font": "ChicagoFLF",
+  "terminal_padding": [
+    6,
+    3
+  ],
+  "terminal_opacity": 1,
+  "movable": true,
+  "titlebar": "none",
+  "traffic_lights": [
+    10,
+    4
+  ],
+  "preview": "layouts/mac-classic.svg"
+}

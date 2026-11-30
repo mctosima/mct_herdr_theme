@@ -1,0 +1,1 @@
+{ "place": "none", "palette": [ { "title": "Mac Classic: Appearance", "command": "mac-classic.appearance", "words": "desktop pattern theme size" }, { "title": "Mac Classic: About This Herdr", "command": "mac-classic.about" } ] }

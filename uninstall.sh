@@ -3,7 +3,7 @@
 # Backups made by install.sh stay in <herdr home>/backups/.
 set -euo pipefail
 
-[[ $# -le 1 ]] || { echo "Usage: $0 [mct-hacker|soundcheck]" >&2; exit 2; }
+[[ $# -le 1 ]] || { echo "Usage: $0 [mct-hacker|soundcheck|mac-classic]" >&2; exit 2; }
 layout=${1:-mct-hacker}
 source "$(dirname "${BASH_SOURCE[0]}")/tools/package-files.sh"
 
